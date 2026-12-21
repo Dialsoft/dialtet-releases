@@ -1,4 +1,4 @@
-DIALTET  Crystal Cascade for The Major BBS v10            Install Guide  v0.1
+DIALTET  Crystal Cascade for The Major BBS v10            Install Guide  v0.2
 ==============================================================================
 
 A real-time falling-crystal puzzle game in ANSI.
@@ -11,7 +11,7 @@ WHAT YOU NEED
 
 OPTION A: INSTALLER (easiest)
 1. Shut the BBS down completely.
-2. Double-click DIALTET-v0.1-Setup.exe.
+2. Double-click DIALTET-v0.2-Setup.exe.
    Windows may say "Windows protected your PC" because the file is new
    and unsigned: click "More info", then "Run anyway".
 3. Check the folder (C:\BBSV10) and click Install.  The installer will
@@ -20,7 +20,7 @@ OPTION A: INSTALLER (easiest)
 
 OPTION B: ZIP
 1. Shut the BBS down completely.
-2. Unzip DIALTET-v0.1.zip into C:\BBSV10, keeping folders.
+2. Unzip DIALTET-v0.2.zip into C:\BBSV10, keeping folders.
 3. Add DIALTET to a menu (see below) and start the BBS.
 
 ADD IT TO A MENU
@@ -54,7 +54,7 @@ fastest time), Timed (best score in 2 minutes).  L picks the start level.
 SYSOP SETTINGS
 On the game menu, holders of the CFGKEY key (default SYSOP) see:
     S  settings page 1: modes, well size, crystal set, speeds, points
-    P  settings page 2: title, colours, looks, access, hall of fame
+    P  settings page 2: title, colors, looks, access, hall of fame
     R  wipe the hall of fame
 Changes are saved to DIALTET\DIALTET.CFG and apply to the next game; no
 restart needed.  The same settings have defaults in DIALTET.MSG (CNF
