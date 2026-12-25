@@ -1,6 +1,6 @@
 #!/bin/sh
 # ---------------------------------------------------------------------------
-# tools/latest.sh - writes latest.json for DIALTET.
+# tools/latest.sh - writes latest.json for DIALCRYS (called DIALTET up to v0.4.1).
 #
 # dialsoft.com reads this file to show the newest version on the DIALTET page
 # and to send its download buttons to the newest file. Run by publish.yml
@@ -13,10 +13,11 @@
 # By Marc (Dialsoft) and Claude (Anthropic AI).
 # ---------------------------------------------------------------------------
 set -e
-REPO=Dialsoft/dialtet-releases; MOD=DIALTET
+REPO=Dialsoft/dialcrys-releases; MOD=DIALCRYS
 cd "$(dirname "$0")/.."
-TAG=$(ls -d dist/"$MOD"-v* | xargs -n1 basename | sort -V | tail -1)
-VER=${TAG#"$MOD"-v}
+# newest version of either name (DIALTET-v0.3 < DIALCRYS-v0.5.1)
+TAG=$(ls -d dist/DIALTET-v* dist/"$MOD"-v* 2>/dev/null | xargs -n1 basename | sed 's/^\(.*\)-v\(.*\)$/\2 \1-v\2/' | sort -V | tail -1 | cut -d" " -f2)
+VER=${TAG#*-v}
 D=dist/$TAG
 DATE=$(sed -n "s/^## v$VER (\([0-9-]*\)).*/\1/p" RELEASE_NOTES.md 2>/dev/null | head -1)
 DESC=$(sed -n 's/^> //p' RELEASE_NOTES.md 2>/dev/null | head -1 | sed 's/\\/\\\\/g; s/"/\\"/g')
