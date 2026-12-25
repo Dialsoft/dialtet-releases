@@ -1,4 +1,4 @@
-DIALCRYS  Crystal Cascade for The Major BBS v10            Install Guide  v0.5.1
+DIALCRYS  Crystal Cascade for The Major BBS v10            Install Guide  v0.6.1
 ==============================================================================
 
 A real-time falling-crystal puzzle game in ANSI and RIP.
@@ -13,7 +13,7 @@ WHAT YOU NEED
 
 OPTION A: INSTALLER (easiest)
 1. Shut the BBS down completely.
-2. Double-click DIALCRYS-v0.5.1-Setup.exe.
+2. Double-click DIALCRYS-v0.6.1-Setup.exe.
    Windows may say "Windows protected your PC" because the file is new
    and unsigned: click "More info", then "Run anyway".
 3. Check the folder (C:\BBSV10) and click Install.  The installer will
@@ -22,7 +22,7 @@ OPTION A: INSTALLER (easiest)
 
 OPTION B: ZIP
 1. Shut the BBS down completely.
-2. Unzip DIALCRYS-v0.5.1.zip into C:\BBSV10, keeping folders.
+2. Unzip DIALCRYS-v0.6.1.zip into C:\BBSV10, keeping folders.
 3. Add DIALCRYS to a menu (see below) and start the BBS.
 
 UPGRADING FROM DIALTET
