@@ -13,7 +13,7 @@
 # By Marc (Dialsoft) and Claude (Anthropic AI).
 # ---------------------------------------------------------------------------
 set -e
-REPO=Dialsoft/dialcrys-releases; MOD=DIALCRYS
+REPO=Dialsoft/dialtet-releases; MOD=DIALCRYS
 cd "$(dirname "$0")/.."
 # newest version of either name (DIALTET-v0.3 < DIALCRYS-v0.5.1)
 TAG=$(ls -d dist/DIALTET-v* dist/"$MOD"-v* 2>/dev/null | xargs -n1 basename | sed 's/^\(.*\)-v\(.*\)$/\2 \1-v\2/' | sort -V | tail -1 | cut -d" " -f2)
