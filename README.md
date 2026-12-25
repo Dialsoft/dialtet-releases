@@ -9,14 +9,14 @@ Every file it installs is prefixed `DIAL`; the installer works only inside your 
 
 ## Download
 
-**[Get the newest version](https://github.com/Dialsoft/dialcrys-releases/releases/latest)**. Each release offers:
+**[Get the newest version](https://github.com/Dialsoft/dialtet-releases/releases/latest)**. Each release offers:
 
 - **DIALCRYS-vX.Y.Z-Setup.exe**: double-click installer
 - **DIALCRYS-vX.Y.Z.zip**: the same files to copy by hand
 - **DIALCRYS-vX.Y.Z-Manual.pdf** and a gameplay video
 - release notes on the release page
 
-Older versions: [all releases](https://github.com/Dialsoft/dialcrys-releases/releases).
+Older versions: [all releases](https://github.com/Dialsoft/dialtet-releases/releases).
 
 - [Release notes, every version](RELEASE_NOTES.md)
 - [Install guide](INSTALL.TXT)
