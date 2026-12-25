@@ -1,14 +1,14 @@
 {
-  "name": "DIALTET",
-  "description": "Crystal Cascade: a real-time falling-crystal puzzle game in ANSI for The Major BBS v10",
-  "version": "0.3",
-  "tag": "DIALTET-v0.3",
-  "published": "2026-12-22",
-  "setup": "https://github.com/Dialsoft/dialtet-releases/releases/download/DIALTET-v0.3/DIALTET-v0.3-Setup.exe",
-  "setup_size": 210836,
-  "zip": "https://github.com/Dialsoft/dialtet-releases/releases/download/DIALTET-v0.3/DIALTET-v0.3.zip",
-  "zip_size": 60327,
-  "release": "https://github.com/Dialsoft/dialtet-releases/releases/tag/DIALTET-v0.3",
-  "notes": "https://raw.githubusercontent.com/Dialsoft/dialtet-releases/main/RELEASE_NOTES.md",
-  "install": "https://raw.githubusercontent.com/Dialsoft/dialtet-releases/main/INSTALL.TXT"
+  "name": "DIALCRYS",
+  "description": "Crystal Cascade: a real-time falling-crystal puzzle game in ANSI and RIP for The Major BBS v10",
+  "version": "0.5.1",
+  "tag": "DIALCRYS-v0.5.1",
+  "published": "2026-12-25",
+  "setup": "https://github.com/Dialsoft/dialcrys-releases/releases/download/DIALCRYS-v0.5.1/DIALCRYS-v0.5.1-Setup.exe",
+  "setup_size": 352000,
+  "zip": "https://github.com/Dialsoft/dialcrys-releases/releases/download/DIALCRYS-v0.5.1/DIALCRYS-v0.5.1.zip",
+  "zip_size": 69973,
+  "release": "https://github.com/Dialsoft/dialcrys-releases/releases/tag/DIALCRYS-v0.5.1",
+  "notes": "https://raw.githubusercontent.com/Dialsoft/dialcrys-releases/main/RELEASE_NOTES.md",
+  "install": "https://raw.githubusercontent.com/Dialsoft/dialcrys-releases/main/INSTALL.TXT"
 }
