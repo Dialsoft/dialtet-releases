@@ -1,14 +1,14 @@
 {
   "name": "DIALCRYS",
   "description": "Crystal Cascade: a real-time falling-crystal puzzle game in ANSI and RIP for The Major BBS v10",
-  "version": "0.5.1",
-  "tag": "DIALCRYS-v0.5.1",
+  "version": "0.6.1",
+  "tag": "DIALCRYS-v0.6.1",
   "published": "2026-12-25",
-  "setup": "https://github.com/Dialsoft/dialtet-releases/releases/download/DIALCRYS-v0.5.1/DIALCRYS-v0.5.1-Setup.exe",
-  "setup_size": 352000,
-  "zip": "https://github.com/Dialsoft/dialtet-releases/releases/download/DIALCRYS-v0.5.1/DIALCRYS-v0.5.1.zip",
-  "zip_size": 69973,
-  "release": "https://github.com/Dialsoft/dialtet-releases/releases/tag/DIALCRYS-v0.5.1",
+  "setup": "https://github.com/Dialsoft/dialtet-releases/releases/download/DIALCRYS-v0.6.1/DIALCRYS-v0.6.1-Setup.exe",
+  "setup_size": 363268,
+  "zip": "https://github.com/Dialsoft/dialtet-releases/releases/download/DIALCRYS-v0.6.1/DIALCRYS-v0.6.1.zip",
+  "zip_size": 84061,
+  "release": "https://github.com/Dialsoft/dialtet-releases/releases/tag/DIALCRYS-v0.6.1",
   "notes": "https://raw.githubusercontent.com/Dialsoft/dialtet-releases/main/RELEASE_NOTES.md",
   "install": "https://raw.githubusercontent.com/Dialsoft/dialtet-releases/main/INSTALL.TXT"
 }
